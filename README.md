@@ -117,7 +117,7 @@ Not found in this paper.
 
 This project was developed by a team of five members.
   * Sagnik Ghosh(Team Leader)
-  * Aditi Sen
+  * Aditi Sen 
   * Kaushal 
   * Pritam 
   * Sneha 

@@ -1,6 +1,4 @@
-import arxiv
-
-
+import arxiv            #open source library
 def fetch_paper(paper_title: str):
     # 1️⃣ Exact title search (highest priority)
     exact_query = f'ti:"{paper_title}"'
